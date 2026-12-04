@@ -1,0 +1,9 @@
+# /Eagle Light Decorator/
+
+Canonical Origin: https://haseeb-demo.github.io/eagle-light-decorator
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/eagle-light-decorator/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/eagle-light-decorator/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/eagle-light-decorator/robots.txt): Crawler rules and permissions.
